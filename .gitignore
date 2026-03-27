@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# venv
+.venv/
+
+# data pesada
+data/
+
+# modelos
+*.pt
+*.pth
+
+# notebooks checkpoints
+.ipynb_checkpoints/
+
+# sistema
+.DS_Store
