@@ -1,0 +1,2 @@
+name,conv_channels,kernel_size,use_batchnorm,dropout,fc_units,lr,batch_size,optimizer,epochs,accuracy,balanced_accuracy,precision,recall,f1_score
+E0_cnn_baseline,"(32, 64)",3,False,0.3,128,0.001,32,adam,10,0.724,0.724,0.7275141475969317,0.724,0.7246224676628954
